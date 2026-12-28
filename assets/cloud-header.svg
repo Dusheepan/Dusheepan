@@ -17,7 +17,7 @@
   <rect width="960" height="180" rx="18" fill="url(#bg)"/>
   <rect width="960" height="180" rx="18" fill="url(#grid)"/>
   <g font-family="system-ui, sans-serif">
-    <text x="44" y="87" font-size="52" font-weight="700" fill="#ffffff">Dusheepan</text>
+    <text x="44" y="87" font-size="43" font-weight="700" fill="#ffffff">Dusheepan Pirabaharan</text>
     <text x="46" y="125" font-size="23" fill="#abe7d9">DevOps and cloud engineering</text>
   </g>
   <path d="M650 90h228" stroke="#73bdaf" stroke-width="3"/>
@@ -26,4 +26,4 @@
     <circle cx="802" cy="90" r="10"/><circle cx="878" cy="90" r="10"/>
   </g>
   <circle class="pulse" cx="650" cy="90" r="6" fill="#ffcf79"/>
-</svg>
+<path d="M0 160 Q220 115 468 154 T960 128 V180 H0Z" fill="#1b676a" opacity=".6"/></svg>

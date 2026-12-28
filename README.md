@@ -1,26 +1,64 @@
-![Dusheepan — DevOps and cloud engineering](assets/cloud-header.svg)
+<div align="center">
 
-Engineering undergraduate at the **University of Ruhuna, Sri Lanka**, seeking a **DevOps or cloud engineering internship**. I’m especially interested in what happens after a commit: how a team tests a release, deploys it, and knows when something goes wrong.
+<img src="assets/cloud-header.svg" width="100%" alt="Dusheepan Pirabaharan · DevOps and cloud engineering"/>
 
-[Connect with me on LinkedIn](https://www.linkedin.com/in/dusheepan-pirabaharan/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dusheepan-pirabaharan/) [![GitHub repositories](https://img.shields.io/badge/GitHub-My_repositories-204C55?style=for-the-badge)](https://github.com/Dusheepan?tab=repositories)
 
-## Projects
+</div>
 
-| Project | What to explore |
-| --- | --- |
-| **[Student Task Manager](https://github.com/Amindra-Edirisuriya/Student-Task-Manager)** · team project | Our repository includes Jenkins pipelines, Docker images and Terraform for an Azure VM. I changed monitoring alert intervals and removed a shared Docker network. [My merged PR](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/pull/10) · [Monitoring configuration in my fork](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring) |
-| **[CI/CD Workshop](https://github.com/Dusheepan/uor-workshop-cicd)** · guided lab | I practiced configuring a GitHub Actions workflow that installs dependencies, runs tests, and builds a Node.js application. [Workflow](https://github.com/Dusheepan/uor-workshop-cicd/blob/main/.github/workflows/ci.yml) · [Run history](https://github.com/Dusheepan/uor-workshop-cicd/actions) |
-| **[DataLedger](https://github.com/Dusheepan/DataLedger)** · AI-assisted personal project | A native macOS menu bar app for understanding network usage. It tracks traffic by app and Wi-Fi network and keeps local history in SQLite. [Accounting logic](https://github.com/Dusheepan/DataLedger/blob/main/Sources/WiFi.swift) · [Edge-case tests](https://github.com/Dusheepan/DataLedger/blob/main/Tests/main.swift) |
+## About me
 
-## Technology by project
+I’m a Computer Engineering undergraduate at the **University of Ruhuna, Sri Lanka**, seeking a **DevOps or cloud engineering internship**. I like working through the questions that come up after a service starts running: which metrics tell us it’s healthy, when should an alert fire, and how do we recover from a bad release?
 
-| Area | Technologies | Where they fit |
-| --- | --- | --- |
-| Monitoring | Prometheus · Alertmanager | Metrics and alert timing in the Student Task Manager monitoring setup |
-| Containers and delivery | Docker Compose · Jenkins · GitHub Actions | The team application’s container stack and delivery pipeline, plus my CI/CD workshop |
-| Cloud infrastructure | Azure Virtual Machines · Terraform | Infrastructure defined in the team repository that I’m studying |
-| Application services | React · Express · Bun · MongoDB · Nginx | The application and dependencies supported by the team pipeline |
-| Native development | Swift · SQLite | DataLedger’s macOS interface and local usage history |
+## Featured projects
+
+<table>
+<tr><td colspan="2" valign="top">
+
+### [Student Task Manager](https://github.com/Amindra-Edirisuriya/Student-Task-Manager) · Team project
+
+Our team’s task manager pairs a containerized web app with Jenkins pipelines and Terraform for an Azure VM. **My contribution** was to change alert intervals and remove a shared Docker network. [See my merged pull request](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/pull/10) · [Explore monitoring in my fork](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring)
+
+`Docker Compose` · `Prometheus` · `Alertmanager` · `Jenkins` · `Terraform` · `Azure`
+
+</td></tr>
+<tr><td width="50%" valign="top">
+
+### [CI/CD Workshop](https://github.com/Dusheepan/uor-workshop-cicd)
+
+In this guided university lab, I configured a workflow to install dependencies, run tests, and build a Node.js app. [See the runs](https://github.com/Dusheepan/uor-workshop-cicd/actions)
+
+`GitHub Actions` · `Node.js`
+
+</td><td width="50%" valign="top">
+
+### [DataLedger](https://github.com/Dusheepan/DataLedger)
+
+An AI-assisted macOS menu bar app for tracking traffic by application and Wi-Fi network. Its tests cover counter resets and network switches. [Explore the tests](https://github.com/Dusheepan/DataLedger/blob/main/Tests/main.swift)
+
+`Swift` · `SQLite` · `macOS`
+
+</td></tr>
+</table>
+
+## Tech stack
+
+**Delivery, infrastructure and monitoring** · Tools in the team project and CI workshop
+
+![Docker, Jenkins, GitHub Actions, Azure, Terraform and Prometheus](https://skillicons.dev/icons?i=docker,jenkins,githubactions,azure,terraform,prometheus)
+
+**Applications and storage** · Technologies in Student Task Manager and DataLedger
+
+![React, Express, Bun, MongoDB, Swift and SQLite](https://skillicons.dev/icons?i=react,express,bun,mongodb,swift,sqlite)
+
+## GitHub activity
+
+[![Weekly GitHub contributions](assets/weekly-activity.svg)](https://github.com/Dusheepan?tab=overview)
+
+Snapshot from GitHub’s contribution calendar, 2026-10-04 to 2026-12-28. Each bar shows the number of contributions in that calendar week.
+
+<details>
+<summary><strong>Explore the delivery and monitoring diagrams</strong></summary>
 
 ## How Student Task Manager is delivered
 
@@ -48,4 +86,10 @@ flowchart LR
     D --> E[Alertmanager]
 ```
 
-My current learning goals are to trace a deployment from commit to health check, understand the network resources behind an Azure VM, and practice rolling back a release.
+</details>
+
+## Currently learning
+
+I’m tracing how Jenkins selects a Docker image for deployment, how Terraform connects an Azure VM to its network, and how to verify a rollback with a health check.
+
+**Open to DevOps and cloud internships.** [Connect with me on LinkedIn](https://www.linkedin.com/in/dusheepan-pirabaharan/).
