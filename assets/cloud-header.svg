@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 180" role="img" aria-labelledby="title desc">
+  <title id="title">Dusheepan · DevOps and cloud engineering</title>
+  <desc id="desc">An animated signal travels through four connected pipeline stages.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#101e34"/><stop offset="1" stop-color="#163d49"/>
+    </linearGradient>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#89cabb" opacity=".22"/>
+    </pattern>
+  </defs>
+  <style>
+    .pulse { animation: travel 5s ease-in-out infinite; }
+    @keyframes travel { 0%,12% {transform:translateX(0)} 85%,100% {transform:translateX(228px)} }
+    @media (prefers-reduced-motion: reduce) { .pulse { animation:none } }
+  </style>
+  <rect width="960" height="180" rx="18" fill="url(#bg)"/>
+  <rect width="960" height="180" rx="18" fill="url(#grid)"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="44" y="87" font-size="43" font-weight="700" fill="#ffffff">Dusheepan Pirabaharan</text>
+    <text x="46" y="125" font-size="23" fill="#abe7d9">DevOps and cloud engineering</text>
+  </g>
+  <path d="M650 90h228" stroke="#73bdaf" stroke-width="3"/>
+  <g fill="#163340" stroke="#9de7d8" stroke-width="3">
+    <circle cx="650" cy="90" r="10"/><circle cx="726" cy="90" r="10"/>
+    <circle cx="802" cy="90" r="10"/><circle cx="878" cy="90" r="10"/>
+  </g>
+  <circle class="pulse" cx="650" cy="90" r="6" fill="#ffcf79"/>
+<path d="M0 160 Q220 115 468 154 T960 128 V180 H0Z" fill="#1b676a" opacity=".6"/></svg>

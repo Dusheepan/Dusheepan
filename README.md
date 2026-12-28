@@ -1,15 +1,95 @@
-# Dusheepan
+<div align="center">
 
-I’m an engineering undergraduate at the University of Ruhuna, Sri Lanka, seeking a DevOps or cloud engineering internship. I’m interested in how teams deploy a service, monitor it, and recover when a release goes wrong.
+<img src="assets/cloud-header.svg" width="100%" alt="Dusheepan Pirabaharan · DevOps and cloud engineering"/>
 
-## Featured project
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/dusheepan-pirabaharan/) [![GitHub repositories](https://img.shields.io/badge/GitHub-My_repositories-204C55?style=for-the-badge)](https://github.com/Dusheepan?tab=repositories)
 
-**[Student Task Manager](https://github.com/Amindra-Edirisuriya/Student-Task-Manager)** is a team project with a React frontend, an Express API, and MongoDB. Our repository includes a Jenkins pipeline for testing and building container images, Terraform configuration for an Azure VM, and deployment scripts that check service health.
+</div>
 
-**My contribution** focused on monitoring and container networking. I changed alert timing and removed a shared Docker network. [Review my merged pull request](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/pull/10) or [explore the monitoring configuration in my fork](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring).
+## About me
 
-## CI/CD practice
+I’m a Computer Engineering undergraduate at the **University of Ruhuna, Sri Lanka**, seeking a **DevOps or cloud engineering internship**. I like working through the questions that come up after a service starts running: which metrics tell us it’s healthy, when should an alert fire, and how do we recover from a bad release?
 
-In the [University of Ruhuna CI/CD workshop](https://github.com/Dusheepan/uor-workshop-cicd), I practiced configuring a GitHub Actions pipeline. Its [workflow](https://github.com/Dusheepan/uor-workshop-cicd/blob/main/.github/workflows/ci.yml) installs dependencies, runs tests, and builds the application. The [run history](https://github.com/Dusheepan/uor-workshop-cicd/actions) shows the results.
+## Featured projects
 
-My current learning goals are to trace a deployment from commit to health check, understand the network resources behind an Azure VM, and practice rolling back a release.
+<table>
+<tr><td colspan="2" valign="top">
+
+### [Student Task Manager](https://github.com/Amindra-Edirisuriya/Student-Task-Manager) · Team project
+
+Our team’s task manager pairs a containerized web app with Jenkins pipelines and Terraform for an Azure VM. **My contribution** was to change alert intervals and remove a shared Docker network. [See my merged pull request](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/pull/10) · [Explore monitoring in my fork](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring)
+
+`Docker Compose` · `Prometheus` · `Alertmanager` · `Jenkins` · `Terraform` · `Azure`
+
+</td></tr>
+<tr><td width="50%" valign="top">
+
+### [CI/CD Workshop](https://github.com/Dusheepan/uor-workshop-cicd)
+
+In this guided university lab, I configured a workflow to install dependencies, run tests, and build a Node.js app. [See the runs](https://github.com/Dusheepan/uor-workshop-cicd/actions)
+
+`GitHub Actions` · `Node.js`
+
+</td><td width="50%" valign="top">
+
+### [DataLedger](https://github.com/Dusheepan/DataLedger)
+
+An AI-assisted macOS menu bar app for tracking traffic by application and Wi-Fi network. Its tests cover counter resets and network switches. [Explore the tests](https://github.com/Dusheepan/DataLedger/blob/main/Tests/main.swift)
+
+`Swift` · `SQLite` · `macOS`
+
+</td></tr>
+</table>
+
+## Tech stack
+
+**Delivery, infrastructure and monitoring** · Tools in the team project and CI workshop
+
+![Docker, Jenkins, GitHub Actions, Azure, Terraform and Prometheus](https://skillicons.dev/icons?i=docker,jenkins,githubactions,azure,terraform,prometheus)
+
+**Applications and storage** · Technologies in Student Task Manager and DataLedger
+
+![React, Express, Bun, MongoDB, Swift and SQLite](https://skillicons.dev/icons?i=react,express,bun,mongodb,swift,sqlite)
+
+## GitHub activity
+
+[![Weekly GitHub contributions](assets/weekly-activity.svg)](https://github.com/Dusheepan?tab=overview)
+
+Snapshot from GitHub’s contribution calendar, 2026-10-04 to 2026-12-28. Each bar shows the number of contributions in that calendar week.
+
+<details>
+<summary><strong>Explore the delivery and monitoring diagrams</strong></summary>
+
+## How Student Task Manager is delivered
+
+The team’s [Jenkins configuration](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/tree/main/jenkins) ties a release to its commit. Selecting an earlier image tag provides a rollback path.
+
+```mermaid
+flowchart LR
+    A[Commit] --> B[Lint and unit tests]
+    B --> C[Build tagged images]
+    C --> D[Integration tests and scan]
+    D --> E[Docker Hub]
+    E --> F[Deploy on Azure VM]
+    F --> G[Health check]
+```
+
+## How monitoring works in my fork
+
+Prometheus collects metrics from the service and host. Alert rules determine which conditions are sent to Alertmanager. [Monitoring files](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring)
+
+```mermaid
+flowchart LR
+    A[Express API metrics] --> C[Prometheus]
+    B[Node Exporter] --> C
+    C --> D[Evaluate alert rules]
+    D --> E[Alertmanager]
+```
+
+</details>
+
+## Currently learning
+
+I’m tracing how Jenkins selects a Docker image for deployment, how Terraform connects an Azure VM to its network, and how to verify a rollback with a health check.
+
+**Open to DevOps and cloud internships.** [Connect with me on LinkedIn](https://www.linkedin.com/in/dusheepan-pirabaharan/).
