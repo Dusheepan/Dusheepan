@@ -1,15 +1,51 @@
-# Dusheepan
+![Dusheepan — DevOps and cloud engineering](assets/cloud-header.svg)
 
-I’m an engineering undergraduate at the University of Ruhuna, Sri Lanka, seeking a DevOps or cloud engineering internship. I’m interested in how teams deploy a service, monitor it, and recover when a release goes wrong.
+Engineering undergraduate at the **University of Ruhuna, Sri Lanka**, seeking a **DevOps or cloud engineering internship**. I’m especially interested in what happens after a commit: how a team tests a release, deploys it, and knows when something goes wrong.
 
-## Featured project
+[Connect with me on LinkedIn](https://www.linkedin.com/in/dusheepan-pirabaharan/)
 
-**[Student Task Manager](https://github.com/Amindra-Edirisuriya/Student-Task-Manager)** is a team project with a React frontend, an Express API, and MongoDB. Our repository includes a Jenkins pipeline for testing and building container images, Terraform configuration for an Azure VM, and deployment scripts that check service health.
+## Projects
 
-**My contribution** focused on monitoring and container networking. I changed alert timing and removed a shared Docker network. [Review my merged pull request](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/pull/10) or [explore the monitoring configuration in my fork](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring).
+| Project | What to explore |
+| --- | --- |
+| **[Student Task Manager](https://github.com/Amindra-Edirisuriya/Student-Task-Manager)** · team project | Our repository includes Jenkins pipelines, Docker images and Terraform for an Azure VM. I changed monitoring alert intervals and removed a shared Docker network. [My merged PR](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/pull/10) · [Monitoring configuration in my fork](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring) |
+| **[CI/CD Workshop](https://github.com/Dusheepan/uor-workshop-cicd)** · guided lab | I practiced configuring a GitHub Actions workflow that installs dependencies, runs tests, and builds a Node.js application. [Workflow](https://github.com/Dusheepan/uor-workshop-cicd/blob/main/.github/workflows/ci.yml) · [Run history](https://github.com/Dusheepan/uor-workshop-cicd/actions) |
+| **[DataLedger](https://github.com/Dusheepan/DataLedger)** · AI-assisted personal project | A native macOS menu bar app for understanding network usage. It tracks traffic by app and Wi-Fi network and keeps local history in SQLite. [Accounting logic](https://github.com/Dusheepan/DataLedger/blob/main/Sources/WiFi.swift) · [Edge-case tests](https://github.com/Dusheepan/DataLedger/blob/main/Tests/main.swift) |
 
-## CI/CD practice
+## Technology by project
 
-In the [University of Ruhuna CI/CD workshop](https://github.com/Dusheepan/uor-workshop-cicd), I practiced configuring a GitHub Actions pipeline. Its [workflow](https://github.com/Dusheepan/uor-workshop-cicd/blob/main/.github/workflows/ci.yml) installs dependencies, runs tests, and builds the application. The [run history](https://github.com/Dusheepan/uor-workshop-cicd/actions) shows the results.
+| Area | Technologies | Where they fit |
+| --- | --- | --- |
+| Monitoring | Prometheus · Alertmanager | Metrics and alert timing in the Student Task Manager monitoring setup |
+| Containers and delivery | Docker Compose · Jenkins · GitHub Actions | The team application’s container stack and delivery pipeline, plus my CI/CD workshop |
+| Cloud infrastructure | Azure Virtual Machines · Terraform | Infrastructure defined in the team repository that I’m studying |
+| Application services | React · Express · Bun · MongoDB · Nginx | The application and dependencies supported by the team pipeline |
+| Native development | Swift · SQLite | DataLedger’s macOS interface and local usage history |
+
+## How Student Task Manager is delivered
+
+The team’s [Jenkins configuration](https://github.com/Amindra-Edirisuriya/Student-Task-Manager/tree/main/jenkins) ties a release to its commit. Selecting an earlier image tag provides a rollback path.
+
+```mermaid
+flowchart LR
+    A[Commit] --> B[Lint and unit tests]
+    B --> C[Build tagged images]
+    C --> D[Integration tests and scan]
+    D --> E[Docker Hub]
+    E --> F[Deploy on Azure VM]
+    F --> G[Health check]
+```
+
+## How monitoring works in my fork
+
+Prometheus collects metrics from the service and host. Alert rules determine which conditions are sent to Alertmanager. [Monitoring files](https://github.com/Dusheepan/Student-Task-Manager/tree/main/monitoring)
+
+```mermaid
+flowchart LR
+    A[Express API metrics] --> C[Prometheus]
+    B[Node Exporter] --> C
+    C --> D[Evaluate alert rules]
+    D --> E[Alertmanager]
+```
 
 My current learning goals are to trace a deployment from commit to health check, understand the network resources behind an Azure VM, and practice rolling back a release.
